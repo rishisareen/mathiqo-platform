@@ -1,0 +1,16 @@
+{
+  "name": "mathiqo-platform",
+  "private": true,
+  "type": "module",
+  "workspaces": [
+    "packages/*",
+    "apps/*"
+  ],
+  "scripts": {
+    "test": "npm run test -w @mathiqo/generator -w @mathiqo/orchestrator",
+    "build:bank": "node packages/generator/scripts/build-bank.ts",
+    "dev": "npm run dev -w @mathiqo/runner",
+    "build": "npm run build -w @mathiqo/runner",
+    "typecheck": "npm run typecheck -w @mathiqo/runner"
+  }
+}
